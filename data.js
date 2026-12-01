@@ -1,8 +1,11 @@
 // Edite este arquivo. IDs devem ser únicos. Imagens: assets/nome.webp ou URL HTTPS.
 window.DRAG = {
  season: 10, whatsapp: '',
- // A capa inicial foi recortada do mockup e já contém título e sinopse.
- cover: 'assets/season-10.webp', coverHasText: true,
+ // Informe uma imagem promocional limpa, sem texto, quando estiver disponível.
+ cover: '',
+ title: 'Season 10',
+ footer: 'DRAG RACE © 2018 – 2026',
+ groupLabel: 'WhatsApp group',
  synopsis: 'As queens retornam ao work room para uma nova temporada de Drag Race, mas mal sabem elas que o mal está à espreita.',
  queens: [],
  episodes: [],

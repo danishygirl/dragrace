@@ -1,11 +1,9 @@
-# RuPaul’s Drag Race RPG — V2
+# Drag Race RPG — V3
+Site estático. Envie o conteúdo deste ZIP para a raiz do repositório GitHub. No Cloudflare Pages: branch main, framework None, build vazio, output `.`. Não há dependências.
 
-Site estático, sem dependências. Envie os arquivos desta pasta (não a pasta externa) para a raiz do repositório GitHub. No Cloudflare Pages: branch main, framework None, build command vazio, output directory `.`. Não precisa de npm.
-
-## Atualizar conteúdo
-
-Edite somente `data.js`. Os exemplos comentados mostram todos os campos. Substitua `queens: []`, `episodes: []`, `winners: []` pelas listas preenchidas; separe objetos com vírgulas. Não duplique essas propriedades. Coloque as imagens em `assets/` e use caminhos como `assets/nome.webp`. `position` permite ajustar o enquadramento do retrato. O carrossel exibe mosaicos completos, sem cortar. Os resultados são ligados ao ID do episódio, não à posição da coluna. Use WIN, HIGH, SAFE, LOW, BOTTOM, ELIMIN. Cadastrar `whatsapp` com URL de convite ativa o link na home.
-
-A capa e a logo iniciais foram recortadas do mockup fornecido. A capa contém o texto original incorporado. Para substituir por uma imagem limpa, altere `cover` e coloque `coverHasText: false`; título e sinopse passarão a ser texto HTML editável. Os retratos ilustrativos do mockup não foram cadastrados como queens reais. As listas começam vazias.
-
-As páginas usam rotas hash: #home, #queens, #episodes, #track, #fame. Funcionam no Cloudflare sem regras de redirecionamento. As fichas fecham com X, Esc ou clique fora. O carrossel funciona com botões, pontos e setas do teclado.
+## Editar
+- `data.js`: temporada, título, sinopse, rodapé, link do WhatsApp, capa, elenco, episódios, mosaicos e vencedoras. Os exemplos comentados mostram os campos. Para cadastrar, substitua os arrays vazios pelos dados seguindo esses exemplos.
+- Capa: coloque uma fotografia limpa em `assets/` e informe `cover: 'assets/capa.webp'`. Enquanto vazia, usa o gradiente de referência. Todo texto da capa é HTML, não parte da imagem.
+- `assets/logo-original.webp`: logo enviada, preservada. `assets/logo.webp`: mesma máscara em rosa, resolução nativa.
+- `style.css`: estilos e paleta. `app.js`: navegação e interações. `index.html`: entrada.
+- Não há personagens ou resultados fictícios cadastrados. Para testar fichas e carrosséis, preencha os exemplos em data.js. O site é público e não possui painel administrativo.
