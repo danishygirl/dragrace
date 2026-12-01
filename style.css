@@ -65,3 +65,6 @@
 .profile-photo > img { position:absolute; inset:0; }
 .gallery .portrait::after, .profile-photo::after { z-index:1; opacity:.65 !important; background:linear-gradient(90deg,#25020985,#89235b30),url("assets/gradient.webp") center/cover !important; }
 .gallery .portrait .season-tag { z-index:2; }
+
+/* Mosaicos completos da runway */
+.look-full-image{margin:0 auto 24px;max-width:100%;min-width:0}.look-full-image figcaption{font-size:13px;color:var(--berry);margin:0 0 10px;font-weight:500}.look-full-image img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;border-radius:8px;object-fit:contain}.mosaic-modal{overflow-y:auto;overflow-x:hidden}
