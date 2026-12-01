@@ -29,3 +29,6 @@ A página Episodes agora abre uma página individual por episódio (`#episode/ID
 - As capas de episódios e da home recebem camada de gradiente em CSS, sem modificar os arquivos originais. Os mosaicos permanecem sem filtro para preservar os looks.
 - Clique em Ampliar para ver a imagem inteira e a descrição abaixo; feche com X ou Esc. As duas galerias são independentes.
 - A configuração Pages e o painel de fichas continuam iguais à V6. Não use `npx wrangler deploy` (Workers).
+
+## V8
+Grade simétrica em duas colunas, runway principal e lip sync compacto. Pop-ups e dados preservados.
