@@ -47,3 +47,15 @@
 @media(max-width:360px){.challenge-results,.guest-list{grid-template-columns:minmax(0,1fr)}.lip-results .fields{grid-template-columns:minmax(0,1fr)}}
 
 .home-foot{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}.home-foot .copyright{grid-column:2;text-align:center;font-weight:400;white-space:nowrap}.home-foot .copyright strong{font-weight:700}.home-foot .whatsapp{justify-self:start}@media(max-width:600px){.home-foot{grid-template-columns:1fr;justify-items:center}.home-foot .copyright{grid-column:1}.home-foot .whatsapp{justify-self:center}.home-foot>span:empty{display:none}}
+
+/* Direção visual das fichas: fotografia monocromática + gradiente dos episódios.
+   A camada é permanente, inclusive no hover, e não altera o arquivo original. */
+.gallery .portrait,.profile-photo{isolation:isolate;overflow:hidden}
+.gallery .portrait img,.profile-photo img{filter:grayscale(1) contrast(1.04);}
+.gallery .portrait::after,.profile-photo::after{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,#25020985,#89235b30),url('assets/gradient.webp') center/cover;
+  opacity:.48;mix-blend-mode:normal;
+}
+.gallery .portrait:hover::after,.gallery .portrait:focus-visible::after{opacity:.48}
+.gallery .portrait .season-tag{z-index:1}
