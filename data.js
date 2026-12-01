@@ -45,7 +45,7 @@ window.DRAG = {
     "results": {}
   }
 ],
- episodes: [],
+ episodes: [{id:'demo-episode',number:1,demo:true,title:'The First Runway',date:'',image:'',synopsis:'Episódio de demonstração para visualizar o layout. Todos os textos e resultados poderão ser substituídos.',miniChallenge:'Apresentação das participantes no Werk Room.',challenge:'Criar um look que traduza a identidade artística da queen.',runway:'Signature Drag',guests:[{name:'Jurado convidado',role:'Nome a confirmar'}],winner:'A definir',eliminated:'A definir',lipsync:{song:'A definir',artist:'',queens:[],saved:'',eliminated:'',description:'Espaço para descrever a performance.'},looks:[1,2,3].map(n=>({queenId:'demo-'+n,image:'assets/queen-demo-'+n+'.webp',description:'Texto demonstrativo da Queen 0'+n+'. Aqui entra a descrição individual do mosaico, incluindo referências, peças, maquiagem, acessórios e conceito do look.'}))}],
  winners: [
   {
     "id": "winner-demo-1",

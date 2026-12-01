@@ -1,0 +1,1 @@
+(async()=>{try{const r=await fetch('/api/fichas',{cache:'no-store'});if(r.ok){const d=await r.json();for(const k of ['queens','winners'])if(Array.isArray(d[k]))window.DRAG[k]=d[k];}}catch{}const script=document.createElement('script');script.src='app.js';document.body.append(script);})();

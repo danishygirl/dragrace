@@ -10,3 +10,15 @@ Site estático. Envie o conteúdo deste ZIP para a raiz do repositório GitHub. 
 
 ## V4 — prévia das galerias
 As três imagens enviadas estão em assets/queen-demo-1.webp até queen-demo-3.webp. Os nomes, temporadas do Hall of Fame e fichas são exemplos editáveis em data.js, não resultados oficiais.
+
+## V5 — Painel de moderação
+1. Envie todos os arquivos ao GitHub, incluindo a pasta functions.
+2. Cloudflare Dashboard: crie um namespace Workers KV (ex.: drag-race-fichas).
+3. No projeto Pages, Settings > Bindings, adicione KV namespace com nome DRAG_DATA e selecione o namespace criado.
+4. Em Settings > Variables and Secrets, adicione MOD_PASSWORD como segredo, com uma senha longa e exclusiva. Configure no ambiente Production (e Preview se necessário).
+5. Faça um novo deploy após configurar os bindings. Abra /moderador.html no domínio do site.
+6. Selecione a galeria, edite ou crie fichas, clique Aplicar ficha e depois Publicar alterações com a senha. O conteúdo fica no KV, não no GitHub. As imagens enviadas são redimensionadas para até 1400 px e armazenadas junto às fichas. Faça backups regularmente. O KV pode levar cerca de um minuto para propagar mudanças.
+A página do painel não é secreta; a API de escrita exige senha. Os dados publicados são públicos. Para restringir também o acesso visual ao painel, configure Cloudflare Access. Não use dados pessoais privados. Edições simultâneas não são mescladas: use um moderador por vez. Não remova o namespace KV em futuros deploys. O painel não modifica episódios nem os resultados existentes das fichas.
+
+## V6 — Episodes
+A página Episodes agora abre uma página individual por episódio (`#episode/ID`), não um pop-up. Em `data.js`, edite a lista `episodes`. O episódio `demo-episode` é apenas uma demonstração e usa retratos provisórios no lugar de mosaicos. Substitua-o pelos episódios reais. Campos: `id`, `number`, `title`, `date`, `image`, `synopsis`, `miniChallenge`, `challenge`, `runway`, `guests` (lista de `{name,role,image}`), `winner`, `eliminated`, `lipsync` (`{song,artist,queens:[],saved,eliminated,description,url,image}`), `looks` (lista de `{queenId,name,image,description}`). `name` é opcional se `queenId` corresponder ao cadastro. Imagens em `assets/` ou URL HTTPS. O painel de moderação de fichas da V5 continua intacto; ainda não edita episódios.
