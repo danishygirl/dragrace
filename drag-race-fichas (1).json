@@ -1,0 +1,246 @@
+{
+  "queens": [
+    {
+      "id": "demo-1",
+      "name": "Adore Delano",
+      "player": "Daniel Noriega",
+      "age": "30",
+      "origin": "California",
+      "photoplayer": "Adore Delano",
+      "bio": "Adore Delano é uma competidora da décima temporada.",
+      "image": "assets/queen-demo-1.webp",
+      "position": "50% 20%",
+      "results": {}
+    },
+    {
+      "id": "demo-2",
+      "name": "Yvie Odly",
+      "player": "Yvie",
+      "age": "30",
+      "origin": "Estados Unidos",
+      "photoplayer": "Yvie Oddly",
+      "bio": "Yvie oddly é uma competidora da décima temporada.",
+      "image": "assets/queen-demo-2.webp",
+      "position": "50% 15%",
+      "results": {}
+    },
+    {
+      "id": "demo-3",
+      "name": "Queen 03",
+      "player": "A definir",
+      "age": "A definir",
+      "origin": "A definir",
+      "photoplayer": "A definir",
+      "bio": "Ficha de demonstração. Substitua este texto pela biografia da participante.",
+      "image": "assets/queen-demo-3.webp",
+      "position": "50% 0%",
+      "results": {}
+    }
+  ],
+  "winners": [
+    {
+      "id": "winner-demo-1",
+      "name": "Left Eye",
+      "player": "DANISHYGIRL",
+      "age": "31",
+      "origin": "Estados Unidos",
+      "photoplayer": "Aquaria",
+      "bio": "Left Eye é a primeira vencedora da competição, que teve sua primeira edição em 2018.",
+      "image": "https://66.media.tumblr.com/c824f10778ba7eff12fb459c3f354ef9/tumblr_inline_opotofBvip1u0kr49_540.png",
+      "position": "50% 12%",
+      "results": {},
+      "season": "1"
+    },
+    {
+      "id": "1e90d94b-38a0-4282-a63a-9662727b104a",
+      "name": "Storm Rivera",
+      "results": {},
+      "position": "50% 20%",
+      "season": "2",
+      "player": "VICKY",
+      "age": "30",
+      "origin": "Estados Unidos",
+      "photoplayer": "Pabllo Vittar",
+      "image": "https://media-manager.noticiasaominuto.com.br/960/naom_663a26dff0289.webp",
+      "bio": "Storm Rivera é a campeã da segunda temporada de Rupaul's Drag Race, ao ar em 2019."
+    },
+    {
+      "id": "a505c1ef-61d2-42a8-8c31-d0e3e6b19be6",
+      "name": "Satan'a",
+      "results": {},
+      "position": "50% 20%",
+      "season": "3",
+      "player": "ALIKA",
+      "age": "35",
+      "origin": "Estados Unidos",
+      "photoplayer": "Gloria Groove",
+      "image": "https://images.redetv.uol.com.br/public/programas/tvfama/20251112180843uBw6Amp4kz.jpg",
+      "bio": "Satan'a venceu a terceira edição."
+    },
+    {
+      "id": "56caa12f-bb11-490f-a270-8696fb5eceb8",
+      "name": "Mad Madison",
+      "results": {},
+      "position": "50% 23%",
+      "season": "4",
+      "player": "RAINBOW",
+      "age": "33 anos",
+      "origin": "Estados Unidos",
+      "photoplayer": "Scarlet Envy",
+      "image": "https://static.wikia.nocookie.net/icarly/images/4/4f/Scarlet_Envy.png/revision/latest?cb=20211214155242",
+      "bio": "Mad Madison foi a grande campeã da quarta temporada."
+    },
+    {
+      "id": "e9343356-f15a-4ad8-9c25-0329f2d40f2d",
+      "name": "Miz Pan Cake",
+      "results": {},
+      "position": "50% 20%",
+      "season": "All Stars 1",
+      "player": "CONSTANCE",
+      "age": "37",
+      "origin": "Porto Rico",
+      "photoplayer": "Lia Clark",
+      "image": "https://br.trace.tv/wp-content/uploads/2022/02/lia-clark.jpg",
+      "bio": "Miz Pan Cake venceu a primeira edição do All Stars."
+    },
+    {
+      "id": "faffd263-823c-408f-9631-116f185a8ee9",
+      "name": "Shadow Tortinha Para A Esquerda",
+      "results": {},
+      "position": "50% 7%",
+      "season": "5",
+      "player": "VICKY",
+      "age": "33",
+      "origin": "Estados Unidos",
+      "photoplayer": "Miss Fame",
+      "image": "https://thebuzzmag.ca/wp-content/uploads/2015/06/Miss-Fame-geek-mythology-07.jpg",
+      "bio": "Shadow foi a campeã da quinta temporada."
+    },
+    {
+      "id": "58b15c7e-d0bd-4c02-be39-12594a137852",
+      "name": "Antonietta",
+      "results": {},
+      "position": "50% 20%",
+      "season": "6",
+      "player": "GUIVERME",
+      "age": "34",
+      "origin": "Canadá",
+      "photoplayer": "Courtney Act",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSGfn93gzdHKkIy2ktY_m_84UpPq5H9IiB8lY6cq1g094XJuYFSa2Okws&s=10",
+      "bio": "Antonietta venceu a sexta edição do programa, tornando-se uma das queens mais queridas pelo público."
+    },
+    {
+      "id": "ea8fc061-8362-4445-b12a-93d9a1bd09fd",
+      "name": "Bloody Mary",
+      "results": {},
+      "position": "50% 20%",
+      "season": "All Stars 2",
+      "player": "KAEL",
+      "age": "36",
+      "origin": "Estados Unidos",
+      "photoplayer": "Adore Delano",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsHsbNY620sausQMyvlReLnucdO6t_OTC4n0ZTcyFPHs_eflEBqYO1C4Xy&s=10",
+      "bio": "Bloody Mary foi a campeã do All Stars 2."
+    },
+    {
+      "id": "0ab60429-17b4-4c5a-9ba1-c1872ece1a14",
+      "name": "Shaira",
+      "results": {},
+      "position": "50% 20%",
+      "season": "7",
+      "player": "LINIKER",
+      "age": "45",
+      "origin": "Estados Unidos",
+      "photoplayer": "Bebe Zahara Benet",
+      "image": "https://i.pinimg.com/474x/23/e7/98/23e798b537bde0002a2acffc9ca56046.jpg",
+      "bio": "Shaira foi a vencedora da sétima temporada."
+    },
+    {
+      "id": "e824275c-0483-4651-a36c-60cc97b5a8c2",
+      "name": "Sugardevil2002",
+      "results": {},
+      "position": "50% 20%",
+      "season": "8",
+      "player": "NAMI",
+      "age": "24",
+      "origin": "Estados Unidos",
+      "photoplayer": "Cheddar Gorgeous",
+      "image": "https://assets.mycast.io/large/talent/nw6hl3k0p7fs1flrcuntzk6h/cheddar-gorgeous-6uojdv60.webp",
+      "bio": "Sugardevil2002 tornou-se a oitava competidora a vencer o programa."
+    },
+    {
+      "id": "ab6c1256-cac3-4f16-aa20-806be1f63236",
+      "name": "Vivi Badass",
+      "results": {},
+      "position": "50% 20%",
+      "season": "9",
+      "player": "GAB",
+      "age": "25",
+      "origin": "Estados Unidos",
+      "photoplayer": "Urias",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Urias_cantora.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
+      "bio": "Vivi Badass é a atual campeã do reality, vencendo a nona temporada."
+    }
+  ],
+  "episodes": [
+    {
+      "id": "demo-episode",
+      "number": 1,
+      "demo": true,
+      "title": "New Year, New Me",
+      "date": "",
+      "image": "",
+      "synopsis": "Episódio de demonstração para visualizar o layout. Todos os textos e resultados poderão ser substituídos.",
+      "miniWinner": "",
+      "maxiWinner": "",
+      "miniChallenge": "Apresentação das participantes no Werk Room.",
+      "challenge": "Criar um look que traduza a identidade artística da queen.",
+      "runway": "Signature Drag",
+      "guests": [
+        {
+          "name": "Jurado convidado",
+          "role": "Nome a confirmar"
+        }
+      ],
+      "winner": "A definir",
+      "eliminated": "A definir",
+      "lipsync": {
+        "song": "A definir",
+        "artist": "",
+        "queens": [],
+        "saved": "",
+        "eliminated": "",
+        "description": "Espaço para descrever a performance.",
+        "looks": [
+          {
+            "queenId": "demo-1",
+            "image": "assets/queen-demo-1.webp",
+            "description": "Narração demonstrativa da performance da Queen 01. Substitua pelo texto e mosaico do lip sync."
+          },
+          {
+            "queenId": "demo-2",
+            "image": "assets/queen-demo-2.webp",
+            "description": "Narração demonstrativa da performance da Queen 02. Substitua pelo texto e mosaico do lip sync."
+          }
+        ]
+      },
+      "looks": [
+        {
+          "queenId": "demo-1",
+          "image": "assets/queen-demo-1.webp",
+          "description": "Texto demonstrativo da Queen 01. Aqui entra a descrição individual do mosaico, incluindo referências, peças, maquiagem, acessórios e conceito do look."
+        },
+        {
+          "queenId": "demo-2",
+          "image": "assets/queen-demo-2.webp",
+          "description": "Texto demonstrativo da Queen 02. Aqui entra a descrição individual do mosaico, incluindo referências, peças, maquiagem, acessórios e conceito do look."
+        },
+        {
+          "queenId": "demo-3",
+          "image": "assets/queen-demo-3.webp",
+          "description": "Texto demonstrativo da Queen 03. Aqui entra a descrição individual do mosaico, incluindo referências, peças, maquiagem, acessórios e conceito do look."
+        }
+      ]
+    }
+  ]
+}
