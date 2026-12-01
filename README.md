@@ -32,3 +32,6 @@ A página Episodes agora abre uma página individual por episódio (`#episode/ID
 
 ## V8
 Grade simétrica em duas colunas, runway principal e lip sync compacto. Pop-ups e dados preservados.
+
+## V9 — Moderação completa
+O rodapé foi centralizado. O painel moderador.html agora tem três abas: Fichas, Episodes e Track Record. Para fichas, clique em Aplicar ficha antes de publicar. Nos episódios e na tabela, as alterações entram automaticamente no rascunho. Clique em Publicar alterações com a senha para salvar tudo no KV. Exporte um backup antes de alterações grandes. O mesmo namespace DRAG_DATA e a mesma chave fichas-v1 são mantidos; registros antigos sem episódios usam os episódios de data.js até a primeira publicação. O limite de envio do painel é 24 MB por publicação; prefira URLs HTTPS para mosaicos grandes. Não há sincronização automática entre resultado do episódio e Track Record; preencha ambos.
