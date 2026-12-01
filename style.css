@@ -59,3 +59,9 @@
 }
 .gallery .portrait:hover::after,.gallery .portrait:focus-visible::after{opacity:.48}
 .gallery .portrait .season-tag{z-index:1}
+
+/* Filtro fichas v2: camada visível acima da fotografia. */
+.gallery .portrait > img, .profile-photo > img { filter: grayscale(100%) contrast(1.08) !important; position:relative; z-index:0; }
+.profile-photo > img { position:absolute; inset:0; }
+.gallery .portrait::after, .profile-photo::after { z-index:1; opacity:.65 !important; background:linear-gradient(90deg,#25020985,#89235b30),url("assets/gradient.webp") center/cover !important; }
+.gallery .portrait .season-tag { z-index:2; }
