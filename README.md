@@ -22,3 +22,10 @@ A página do painel não é secreta; a API de escrita exige senha. Os dados publ
 
 ## V6 — Episodes
 A página Episodes agora abre uma página individual por episódio (`#episode/ID`), não um pop-up. Em `data.js`, edite a lista `episodes`. O episódio `demo-episode` é apenas uma demonstração e usa retratos provisórios no lugar de mosaicos. Substitua-o pelos episódios reais. Campos: `id`, `number`, `title`, `date`, `image`, `synopsis`, `miniChallenge`, `challenge`, `runway`, `guests` (lista de `{name,role,image}`), `winner`, `eliminated`, `lipsync` (`{song,artist,queens:[],saved,eliminated,description,url,image}`), `looks` (lista de `{queenId,name,image,description}`). `name` é opcional se `queenId` corresponder ao cadastro. Imagens em `assets/` ou URL HTTPS. O painel de moderação de fichas da V5 continua intacto; ainda não edita episódios.
+
+## V7 — Runway e Lip Sync
+- `episodes[].looks`: mosaicos da runway; `episodes[].lipsync.looks`: mosaicos do lip sync, ambos com `queenId` (ou `name`), `image` e `description`.
+- `episodes[].miniWinner` e `episodes[].maxiWinner`: vencedoras dos desafios. `winner` continua como fallback para maxi.
+- As capas de episódios e da home recebem camada de gradiente em CSS, sem modificar os arquivos originais. Os mosaicos permanecem sem filtro para preservar os looks.
+- Clique em Ampliar para ver a imagem inteira e a descrição abaixo; feche com X ou Esc. As duas galerias são independentes.
+- A configuração Pages e o painel de fichas continuam iguais à V6. Não use `npx wrangler deploy` (Workers).
