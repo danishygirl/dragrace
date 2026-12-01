@@ -68,3 +68,9 @@
 
 /* Mosaicos completos da runway */
 .look-full-image{margin:0 auto 24px;max-width:100%;min-width:0}.look-full-image figcaption{font-size:13px;color:var(--berry);margin:0 0 10px;font-weight:500}.look-full-image img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;border-radius:8px;object-fit:contain}.mosaic-modal{overflow-y:auto;overflow-x:hidden}
+
+/* Previews: fill the frame without distortion; full images stay unchanged in the modal. */
+#runway-carousel .slide-media .expand-mosaic > img,
+#lip-carousel .slide-media .expand-mosaic > img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: center;
+}
