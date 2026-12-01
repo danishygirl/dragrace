@@ -1,19 +1,14 @@
-// Edite este arquivo para atualizar o conteúdo da temporada.
-window.RACE = {
- season: '01',
- status: 'Pré-temporada',
- signupUrl: '', // Cole aqui o link de inscrição ou convite.
- promo: 'assets/promo.webp',
- queens: [], // {name:'Nome', image:'assets/queen.webp', hometown:'Cidade', bio:'Biografia', status:'Competindo'}
- episodes: [], // {number:1,title:'Título',challenge:'Desafio',runway:'Tema',winner:'Nome',eliminated:'Nome',summary:'Resumo'}
- track: [], // {name:'Nome',results:['WIN','SAFE','BTM2'],placement:'—'}
- hall: [], // {name:'Nome',season:'01',image:'assets/queen.webp',title:'Winner'}
- untucked: [], // {title:'Título',episode:'01',text:'Texto',image:''}
- rules: [
- {title:'A competição',text:'Cada participante interpreta uma drag queen original, desenvolvendo sua personalidade, estética e trajetória ao longo da temporada.'},
- {title:'Maxi challenges',text:'As queens recebem desafios criativos a cada episódio. As instruções, os critérios e os prazos serão divulgados pela organização.'},
- {title:'Runway',text:'Cada episódio terá um tema de passarela. As participantes apresentam seus looks conforme as orientações do desafio.'},
- {title:'Julgamento e lip sync',text:'Os resultados serão publicados no Track Record. As regras específicas de julgamento, permanência e eliminação serão anunciadas antes da estreia.'},
- {title:'Convivência',text:'Rivalidades e drama fazem parte da interpretação, mas o respeito entre jogadores é indispensável. Não confunda personagem com player.'}
- ]
+// Edite este arquivo. IDs devem ser únicos. Imagens: assets/nome.webp ou URL HTTPS.
+window.DRAG = {
+ season: 10, whatsapp: '',
+ // A capa inicial foi recortada do mockup e já contém título e sinopse.
+ cover: 'assets/season-10.webp', coverHasText: true,
+ synopsis: 'As queens retornam ao work room para uma nova temporada de Drag Race, mas mal sabem elas que o mal está à espreita.',
+ queens: [],
+ episodes: [],
+ winners: [],
+ // Exemplos de estrutura (não aparecem no site enquanto comentados):
+ // queens: [{id:'queen-1',name:'Nome da queen',player:'Player',age:25,origin:'Cidade',photoplayer:'Nome',bio:'Biografia',image:'assets/queen.jpg',position:'50% 25%',results:{'ep-1':'WIN'}}],
+ // episodes: [{id:'ep-1',number:1,title:'Título',image:'assets/ep.jpg',synopsis:'Sinopse',challenge:'Maxi challenge',runway:'Tema',winner:'Nome',eliminated:'Nome',looks:[{queenId:'queen-1',name:'Nome da queen',image:'assets/look.jpg',description:'Descrição da runway'}]}],
+ // winners: [{id:'winner-1',name:'Nome',season:9,player:'Player',age:25,origin:'Cidade',photoplayer:'Nome',bio:'Biografia',image:'assets/winner.jpg'}],
 };

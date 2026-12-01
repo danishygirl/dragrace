@@ -1,14 +1,11 @@
-# RuPaul’s Drag Race RPG
-Site estático, sem dependências, sem npm e sem etapa de compilação.
+# RuPaul’s Drag Race RPG — V2
 
-## Publicar
-1. Crie um repositório no GitHub. Extraia o ZIP e envie os arquivos e a pasta assets para a raiz do repositório (index.html deve estar na raiz).
-2. No Cloudflare, abra Workers & Pages, crie um projeto Pages conectado ao GitHub e selecione o repositório.
-3. Framework preset: None. Build command: deixe vazio. Build output directory: `.` (raiz). Root directory: deixe vazio. Selecione a branch main e publique.
-4. As próximas alterações no GitHub serão publicadas automaticamente se o deploy automático estiver habilitado.
+Site estático, sem dependências. Envie os arquivos desta pasta (não a pasta externa) para a raiz do repositório GitHub. No Cloudflare Pages: branch main, framework None, build command vazio, output directory `.`. Não precisa de npm.
 
-## Atualizar
-Edite data.js no GitHub. Há exemplos comentados para cada seção. Coloque imagens novas em assets e use seus caminhos no data.js. Configure signupUrl com o link real quando disponível. A tabela de resultados cresce conforme os episódios e resultados cadastrados. O regulamento inicial é uma proposta; revise antes de publicar. O site não coleta inscrições nem possui painel administrativo; o botão de inscrição abre o link externo configurado.
+## Atualizar conteúdo
 
-## Identidade visual
-Paleta: #FFF3F2, #FFCAE4, #F10291, #89235B, #250209. A primeira referência enviada é usada no fundo; o pôster enviado é usado sem alterações. A marca no cabeçalho é tipográfica, não o arquivo oficial da logo. Projeto de fãs, sem afiliação oficial.
+Edite somente `data.js`. Os exemplos comentados mostram todos os campos. Substitua `queens: []`, `episodes: []`, `winners: []` pelas listas preenchidas; separe objetos com vírgulas. Não duplique essas propriedades. Coloque as imagens em `assets/` e use caminhos como `assets/nome.webp`. `position` permite ajustar o enquadramento do retrato. O carrossel exibe mosaicos completos, sem cortar. Os resultados são ligados ao ID do episódio, não à posição da coluna. Use WIN, HIGH, SAFE, LOW, BOTTOM, ELIMIN. Cadastrar `whatsapp` com URL de convite ativa o link na home.
+
+A capa e a logo iniciais foram recortadas do mockup fornecido. A capa contém o texto original incorporado. Para substituir por uma imagem limpa, altere `cover` e coloque `coverHasText: false`; título e sinopse passarão a ser texto HTML editável. Os retratos ilustrativos do mockup não foram cadastrados como queens reais. As listas começam vazias.
+
+As páginas usam rotas hash: #home, #queens, #episodes, #track, #fame. Funcionam no Cloudflare sem regras de redirecionamento. As fichas fecham com X, Esc ou clique fora. O carrossel funciona com botões, pontos e setas do teclado.
