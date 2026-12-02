@@ -38,3 +38,6 @@ O rodapé foi centralizado. O painel moderador.html agora tem três abas: Fichas
 
 ### Atualização de desempenho
 A home é renderizada sem aguardar o KV; as demais seções aguardam os dados compartilhados antes de exibi-los. Imagens usam decodificação assíncrona, carregamento sob demanda e prioridade nas prévias abertas; o próximo mosaico é antecipado quando possível. Uploads continuam em WebP com as mesmas dimensões e qualidade, usando codificação assíncrona. URLs externas não são regravadas. Nenhuma alteração no KV ou nos backups é necessária.
+
+### Home no painel
+Na aba Home, configure a imagem, enquadramento, gradiente, título, sinopse, temporada e link do grupo. Use a senha existente e clique em Publicar Home. A Home usa a chave independente home-v1 no mesmo namespace DRAG_DATA, sem sobrescrever fichas-v1. Nenhuma nova associação ou segredo é necessário. A página inicial continua abrindo sem aguardar a leitura das fichas; suas configurações são carregadas separadamente. Backups novos incluem home; backups antigos não substituem a Home. Após importar um backup com home, publique a Home separadamente.
