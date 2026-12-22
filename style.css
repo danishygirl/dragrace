@@ -82,3 +82,20 @@
 .queen-intro{align-items:stretch}.queen-art{position:static;align-self:start}.queen-info{height:0;min-height:100%;box-sizing:border-box;overflow:auto;gap:clamp(10px,1.5vw,20px)}.queen-info>*{flex-shrink:0}.queen-info .queen-bio{flex:1 1 0;min-height:75px;display:flex;flex-direction:column}.queen-bio .category-label{flex:none}.queen-scroll{flex:1;min-height:0;overflow:auto;padding-right:10px}.queen-scroll,.interview-scroll{scrollbar-width:thin;scrollbar-color:#ccc #f5f5f5}.queen-info .queen-text,.queen-detail .queen-text{margin:0;color:#777}.queen-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px;align-items:stretch}.queen-detail{border-radius:5px;padding:clamp(14px,2vw,24px);min-width:0}.confessional-art{aspect-ratio:16/9;background:#f5f5f5;border-radius:5px;overflow:hidden;display:grid;place-items:center;color:#999;font-size:12px;text-align:center;margin-bottom:14px}.confessional-art img{display:block;width:100%;height:100%;object-fit:contain}.interview-scroll{max-height:300px;overflow:auto;padding-right:10px}.queen-detail .queen-looks{grid-template-columns:repeat(auto-fit,minmax(min(125px,100%),1fr))}.queen-detail .queen-results{grid-template-columns:repeat(auto-fit,minmax(68px,1fr))}
 @media(max-width:1000px){.queen-details{grid-template-columns:repeat(2,minmax(0,1fr))}.queen-detail:last-child{grid-column:1/-1}.queen-detail .queen-looks{grid-template-columns:repeat(auto-fill,minmax(145px,1fr))}}
 @media(max-width:760px){.queen-info{height:auto;min-height:0;overflow:visible}.queen-info .queen-bio{flex:auto;min-height:0}.queen-scroll{max-height:260px}.queen-details{grid-template-columns:minmax(0,1fr)}.queen-detail:last-child{grid-column:auto}.queen-detail .queen-looks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Track Record: queens, automatic badges and responsive scoring */
+.track .track-queen{position:sticky;left:0;z-index:1;background:#f7eff3;text-align:left;padding:7px 14px;min-width:165px;max-width:240px}
+.track-queen-link{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;white-space:nowrap}
+.track-queen-link:hover{color:var(--berry)}
+.track-queen-link img,.track-avatar-placeholder{width:36px;height:36px;flex:0 0 36px;border-radius:50%;object-fit:cover;background:#ecd9e3;display:grid;place-items:center;color:var(--berry);font-size:17px}
+.track-queen-link span:last-child{overflow:hidden;text-overflow:ellipsis}
+.track .track-badges,.track .badges-heading{font-weight:750;min-width:80px}
+.track .track-badges{background:#fff8fc;font-size:15px}
+.track-badges.positive{color:#087447}.track-badges.negative{color:#b33251}.track-badges.zero{color:#766c72}
+.track-note{margin:12px 0;color:var(--muted);font-size:12px}
+.track .BOTTOM-WIN,.legend .BOTTOM-WIN{background:#e4f3ec;color:#236a49}
+@media(max-width:650px){.track .track-queen{min-width:135px;max-width:160px;padding:5px 8px}.track-queen-link{gap:7px}.track-queen-link img,.track-avatar-placeholder{width:29px;height:29px;flex-basis:29px}.track .track-badges{min-width:65px}}
+
+/* Siglas compactas para resultados de lip sync */
+.track .BTTM-WIN,.legend .BTTM-WIN{background:#e4f3ec;color:#236a49}
+.track .BTTM-LOSS,.legend .BTTM-LOSS{background:#f8dce6;color:#852748}

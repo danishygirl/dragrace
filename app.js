@@ -2,7 +2,7 @@
 const D=window.DRAG, $=s=>document.querySelector(s), main=$('#main'), modal=$('#modal'), content=$('#modal-content');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const statuses=['WIN','HIGH','SAFE','LOW','BOTTOM','ELIMIN'];
+const statuses=DragTrack.statuses;
 const pages=[['home',`Season ${D.season}`,'home'],['queens','Meet the Queens','meet-the-queens'],['episodes','Episodes','episodes'],['track','Track Record','track-record'],['fame','Hall of Fame','hall-of-fame']];
 const logo='<a href="#home" aria-label="Página inicial"><img class="logo" src="assets/logo.webp" alt="RuPaul’s Drag Race"></a>';
 const icon=n=>`<span class="navicon"><img src="assets/${n}-transparente.png" alt=""></span>`;
@@ -50,7 +50,13 @@ function setupCarousel(target,items,label,isRunway=false){
  }
  target.addEventListener('keydown',event=>{if(!event.target.closest('.controls')||!['ArrowLeft','ArrowRight'].includes(event.key))return;event.preventDefault();const n=index+(event.key==='ArrowLeft'?-1:1);if(n>=0&&n<items.length){index=n;draw();target.querySelector('[aria-current="true"]')?.focus();}});draw();
 }
-function track(){main.innerHTML=`<div class="toolbar"><h1>Track Record</h1></div><div class="table-wrap"><table class="track"><thead><tr><th>Queen</th>${D.episodes.map(e=>`<th scope="col">EP ${esc(e.number)}</th>`).join('')}</tr></thead><tbody>${D.queens.map(q=>`<tr><td>${esc(q.name)}</td>${D.episodes.map(e=>{let s=q.results?.[e.id]||'—';return `<td class="result ${statuses.includes(s)?s:'neutral'}">${esc(s)}</td>`;}).join('')}</tr>`).join('')||`<tr><td colspan="${D.episodes.length+1}">Os resultados serão publicados durante a temporada.</td></tr>`}</tbody></table></div><div class="legend">${statuses.map(s=>`<span class="result ${s}">${s}</span>`).join('')}</div>`;}
+function track(){
+ const queens=DragTrack.ordered(D.queens,D.episodes);
+ main.innerHTML=`<div class="toolbar"><h1>Track Record</h1></div><div class="table-wrap"><table class="track"><thead><tr><th scope="col">Queen</th>${D.episodes.map(e=>`<th scope="col">EP ${esc(e.number)}</th>`).join('')}<th scope="col" class="badges-heading">Badges</th></tr></thead><tbody>${queens.map(q=>{
+  const n=DragTrack.stats(q,D.episodes).badges;
+  return `<tr><th scope="row" class="track-queen"><a href="#queen/${encodeURIComponent(q.id)}" class="track-queen-link">${q.image?img(q.image,'',q.position):'<span class="track-avatar-placeholder" aria-hidden="true">✦</span>'}<span>${esc(q.name)}</span></a></th>${D.episodes.map(e=>{const s=DragTrack.normalize(q.results?.[e.id])||'—';return `<td class="result ${statuses.includes(s)?s.replaceAll(' ','-'):'neutral'}">${esc(s)}</td>`;}).join('')}<td class="track-badges ${n>0?'positive':n<0?'negative':'zero'}" aria-label="${esc(n)} badges">${esc(DragTrack.label(n))}</td></tr>`;
+ }).join('')||`<tr><td colspan="${D.episodes.length+2}">Os resultados serão publicados durante a temporada.</td></tr>`}</tbody></table></div><p class="track-note">Ordem por total de badges. Em caso de empate: mais WINs, mais HIGHs e menos penalidades.</p><div class="legend">${statuses.map(s=>`<span class="result ${s.replaceAll(' ','-')}">${s} (${DragTrack.label(DragTrack.value(s))})</span>`).join('')}</div>`;
+}
 modal.querySelector('.close').onclick=()=>modal.close();modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close();}});modal.addEventListener('close',()=>{document.body.style.overflow='';modal.classList.remove('mosaic-modal');lastFocus?.focus();});window.addEventListener('hashchange',render);render();window.dragDataReady?.then(()=>{if(location.hash&&location.hash!=='#home')render();});
 
 window.dragHomeReady?.then(ok=>{if(!ok)return;const route=location.hash.slice(1)||'home';if(route==='home'||!pages.some(p=>p[0]===route)&&!route.startsWith('episode/')&&!route.startsWith('queen/')){if(!modal.open)render();}else{const el=$('.season-text');if(el)el.textContent=`Season ${D.season}`;}});

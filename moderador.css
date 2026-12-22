@@ -2,3 +2,11 @@
 .edit-section{border:1px solid #ead5df;border-radius:14px;padding:20px;margin:16px 0;background:#fffafa}.edit-section h3{font-weight:500;margin:0 0 16px}.edit-item{background:white;border:1px solid #ead5df;border-radius:10px;padding:16px;margin-bottom:12px}.admin-image{display:block;max-width:240px;max-height:220px;object-fit:contain;margin-bottom:12px}.admin-track{overflow:auto}.admin-track table{border-collapse:collapse;width:100%}.admin-track td,.admin-track th{padding:10px;border:1px solid #ead5df;text-align:left;white-space:nowrap;font-weight:400}.admin-track th{background:#fff3f2}.admin-track select{min-width:105px}.edit-section input:not([type=checkbox]),.edit-section textarea,.edit-section select{width:100%}.edit-section input[type=checkbox]{justify-self:start}
 
 .admin .admin-hero{min-height:0;aspect-ratio:1269/643;padding:clamp(18px,4vw,60px);margin-top:12px}.admin .admin-hero h1{font-size:clamp(25px,5vw,72px);font-weight:400;margin:0 0 12px}.admin .admin-hero p{font-size:clamp(12px,1.4vw,17px)}.admin .admin-hero .hero-number{font-size:clamp(100px,25vw,350px)}.admin .admin-hero .hero-action{margin-top:12px}@media(max-width:650px){.admin .admin-hero{aspect-ratio:auto;min-height:350px}}
+
+/* Track Record editor: automatic ranking and badge preview */
+.admin-track-queen{min-width:175px;position:sticky;left:0;z-index:1;background:#fff3f2!important}
+.admin-track-queen img,.admin-track-avatar-placeholder{width:32px;height:32px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;background:#eddce5;display:inline-grid;place-items:center}
+.admin-track-queen span:last-child{vertical-align:middle}
+.admin-track .admin-track-badges{font-weight:750;text-align:center;background:#fff8fc;min-width:75px}
+.admin-track-badges.positive{color:#087447}.admin-track-badges.negative{color:#b33251}.admin-track-badges.zero{color:#766c72}
+.admin-track-note{font-size:12px;color:#796c75}
