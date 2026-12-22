@@ -99,3 +99,23 @@
 /* Siglas compactas para resultados de lip sync */
 .track .BTTM-WIN,.legend .BTTM-WIN{background:#e4f3ec;color:#236a49}
 .track .BTTM-LOSS,.legend .BTTM-LOSS{background:#f8dce6;color:#852748}
+
+/* Track Record: understated queen names with a clear hover/focus highlight. */
+.track .track-queen-link{color:#777078;transition:color .2s ease,background-color .2s ease;border-radius:7px;padding:3px 5px;margin:-3px -5px}
+.track .track-queen-link:hover,.track .track-queen-link:focus-visible{color:var(--berry);background-color:#f4e0eb}
+.track .track-queen-link img{transition:box-shadow .2s ease,transform .2s ease}
+.track .track-queen-link:hover img,.track .track-queen-link:focus-visible img{box-shadow:0 0 0 2px #b44b82;transform:scale(1.04)}
+
+/* Home: subtle adjustable left-side gradient for legible banner copy.
+   This also applies to the home preview in the moderation panel. */
+.hero.has-cover::after{
+  display:block!important;
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(20,12,19,.70) 0%,rgba(20,12,19,.38) 35%,rgba(20,12,19,.08) 65%,transparent 82%);
+  opacity:var(--home-gradient,.55);
+  pointer-events:none;
+  z-index:0;
+}
+.hero .hero-copy{z-index:1}
